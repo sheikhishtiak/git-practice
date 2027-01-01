@@ -12,5 +12,13 @@ def total(orders):
     return amount
 
 
+def count_items(orders):
+    count = 0
+    for order in orders:
+        count = count + order["quantity"]
+    return count
+
+
 if __name__ == "__main__":
+    print("Items:", count_items(ORDERS))
     print("Total:", total(ORDERS), "dollars")
