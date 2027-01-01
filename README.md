@@ -1,0 +1,6 @@
+# git-practice
+
+A tiny Python shop program that I use to practice Git and GitHub.
+All the orders are invented.
+
+Run it with: `python3 shop.py`
