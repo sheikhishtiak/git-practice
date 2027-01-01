@@ -1,0 +1,8 @@
+# Files Python makes by itself
+__pycache__/
+
+# Files macOS makes by itself
+.DS_Store
+
+# Private settings and passwords
+.env
