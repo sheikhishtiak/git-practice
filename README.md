@@ -5,3 +5,4 @@ All the orders are invented.
 
 Run it with: `python3 shop.py`
 The shop opens at 8.
+The shop closes at 5.
