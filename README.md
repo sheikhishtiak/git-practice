@@ -8,3 +8,4 @@ The shop opens at 8.
 The shop closes at 5.
 It prints the number of items sold and the total price.
 The shop is closed on Sunday.
+It opens again on Monday.
