@@ -22,3 +22,4 @@ def count_items(orders):
 if __name__ == "__main__":
     print("Items:", count_items(ORDERS))
     print("Total:", total(ORDERS), "dollars")
+    print("Thank you for your visit.")
